@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 320 120"
+    width="320"
+    height="120">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C9EF0"/>
+      <stop offset="100%" stop-color="#6487E3"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5"
+          flood-color="#6487E3"
+          flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+
+  <!-- LOGO GROUP CENTER -->
+  <g transform="translate(70 32)">
+
+
+    <!-- ICON -->
+    <rect x="0"
+        y="0"
+        width="60"
+        height="60"
+        rx="16"
+        fill="url(#bgGrad)"
+        filter="url(#shadow)"/>
+
+
+    <!-- clipboard -->
+    <rect x="14"
+        y="20"
+        width="32"
+        height="32"
+        rx="5"
+        fill="#fff"
+        fill-opacity="0.18"/>
+
+
+    <rect x="21"
+        y="16"
+        width="18"
+        height="8"
+        rx="4"
+        fill="#fff"
+        fill-opacity="0.35"/>
+
+
+    <!-- check 1 -->
+    <circle cx="22"
+        cy="31"
+        r="3"
+        fill="none"
+        stroke="#fff"
+        stroke-width="1.3"/>
+
+    <polyline points="20,31 22,33 25,29"
+        fill="none"
+        stroke="#fff"
+        stroke-width="1.2"
+        stroke-linecap="round"/>
+
+
+    <rect x="29"
+        y="29"
+        width="12"
+        height="3"
+        rx="1.5"
+        fill="#fff"
+        fill-opacity="0.7"/>
+
+
+
+    <!-- check 2 -->
+    <circle cx="22"
+        cy="40"
+        r="3"
+        fill="none"
+        stroke="#fff"
+        stroke-width="1.3"/>
+
+    <polyline points="20,40 22,42 25,38"
+        fill="none"
+        stroke="#fff"
+        stroke-width="1.2"
+        stroke-linecap="round"/>
+
+
+    <rect x="29"
+        y="38"
+        width="10"
+        height="3"
+        rx="1.5"
+        fill="#fff"
+        fill-opacity="0.7"/>
+
+
+
+    <!-- TEXT -->
+    <text x="75"
+        y="45"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="42"
+        font-weight="700"
+        fill="#6487E3"
+        letter-spacing="-1">
+      Tasky
+    </text>
+
+
+  </g>
+
+</svg>
