@@ -1,10 +1,8 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-
 import '../../../../core/utils/text_styles.dart';
 import '../../cubit/projects/projects_cubit.dart';
-import '../../data/model/project_model.dart';
 import 'card_widget.dart';
 
 class ProjectsSection extends StatelessWidget {

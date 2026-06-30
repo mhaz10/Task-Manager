@@ -1,11 +1,7 @@
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:go_router/go_router.dart';
 import 'package:task_manager/core/utils/app_colors.dart';
-import 'package:task_manager/core/utils/app_icons.dart';
 import 'package:task_manager/core/utils/text_styles.dart';
 import 'package:task_manager/core/widgets/custom_button.dart';
 import 'package:task_manager/features/auth/cubit/register/register_cubit.dart';
